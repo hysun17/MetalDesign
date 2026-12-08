@@ -1,0 +1,43 @@
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Machine-specific settings; templates remain in Git
+/paths.yaml
+/.env
+/.env.*
+!/.env.example
+!/.env.template
+
+# Downloaded data and model working copies
+/data/
+/models/
+/model_example/
+
+# Calculation outputs used in the README examples
+/generated_cifs/
+/results/
+/completed_results/
+/new_band_results/
+/results.tsv
+
+# Training outputs and logs
+/outputs/
+/multirun/
+/lightning_logs/
+/wandb/
+
+# Manuscript figures are maintained separately
+/figures/
+
+# Desktop and editor files
+.DS_Store
+._*
+/.idea/
+/.vscode/
+*.swp
+*.swo
+*~

@@ -1,0 +1,9 @@
+nao_max: 26
+graph_data_save_path: '${SAVE_PATH}'
+read_openmx_path: null  # Set by scripts/graph.py
+max_SCF_skip: 200
+scfout_paths: '${SCFOUT_DIR}' # Directory of .scfout files or wildcard path
+dat_file_name: '${DAT_NAME}'
+std_file_name: ${STD_NAME} # Set to null if no OpenMX computation was performed
+scfout_file_name: '${SCFOUT_NAME}' # Use 'overlap.scfout' if target Hamiltonian not needed
+soc_switch: ${SOC_SWITCH} # True for SOC, False for non-SOC Hamiltonian

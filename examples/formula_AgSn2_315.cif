@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_AgSn2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.35274220
+_cell_length_b   5.56005001
+_cell_length_c   5.55669689
+_cell_angle_alpha   60.01358032
+_cell_angle_beta   90.20220947
+_cell_angle_gamma   90.05649567
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   AgSn2
+_chemical_formula_sum   'Ag2 Sn4'
+_cell_volume   143.23821445
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ag  Ag0  1  0.79336220  0.09059329  0.28769296  1
+  Sn  Sn1  1  0.29324210  0.08005159  0.62230289  1
+  Sn  Sn2  1  0.29291344  0.40569758  0.96043855  1
+  Sn  Sn3  1  0.79331625  0.75248182  0.95915109  1
+  Sn  Sn4  1  0.79283547  0.41894394  0.62154889  1
+  Ag  Ag5  1  0.29296133  0.74581343  0.28896278  1

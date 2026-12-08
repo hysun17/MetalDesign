@@ -1,0 +1,12 @@
+nao_max: 26
+graph_data_path: '${GRAPH_DATA_PATH}/graph_data.npz'
+hamiltonian_path: '${HAM_RESULT_PATH}/hamiltonian.npy'  # From prediction step. If set to null, the target Hamiltonian in graph_data will be used only.
+nk: 120          # Number of k points
+save_dir: '${SAVE_DIR}' 
+strcture_name: '${MAT_ID}'  # Base name for output files
+soc_switch: ${SOC_VAL}
+spin_colinear: False
+auto_mode: ${AUTO_MODE}  # Auto-generate k-path based on crystal symmetry
+# k_path: ${CUSTOM_KPATH}  # Used if auto_mode is False
+# label: ${CUSTOM_LABEL}  # Labels for k-points in k_path
+Ham_type: 'openmx'

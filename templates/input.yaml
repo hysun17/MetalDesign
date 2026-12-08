@@ -1,0 +1,6 @@
+model_pkl_path: '/path/to/uni-hamgnn_2_1.pkl'
+non_soc_data_dir: '${NON_SOC_PATH}/graph_data.npz'
+soc_data_dir: '${SOC_PATH}/graph_data.npz'  # For SOC calculations
+output_dir: './'
+device: 'cuda'  # This predictor uses the device saved in the model instead.
+calculate_mae: true  # Set to false if ground truth not available
